@@ -1,0 +1,15 @@
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+*.csproj
+*.sln
+*.unitypackage
+.DS_Store
+.AppleDouble
+.LSOverride
+.DS_Store
+.AppleDouble
+.LSOverride
